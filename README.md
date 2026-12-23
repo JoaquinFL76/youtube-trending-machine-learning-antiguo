@@ -1,6 +1,6 @@
 # Machine Learning aplicado a YouTube Trending
 
-Proyecto académico de **Joaquín Fernández Lobato**, desarrollado en el Máster de Inteligencia Artificial de Atrium. Recorre el proceso de preparación de datos, análisis exploratorio, comparación y selección de algoritmos, evaluación e inferencia con modelos guardados.
+Proyecto académico de **Joaquín Fernández Lobato**, desarrollado en el Máster en Python, Big Data e Inteligencia Artificial de Atrium. Recorre el proceso de preparación de datos, análisis exploratorio, comparación y selección de algoritmos, evaluación e inferencia con modelos guardados.
 
 Trabaja con **361.234 apariciones de 184.286 vídeos en diez listas regionales de tendencias**. Una aparición es un registro de un vídeo en una lista y una fecha; un mismo vídeo puede aparecer varias veces. Las regiones representan listas de tendencias, no la nacionalidad de los creadores.
 
